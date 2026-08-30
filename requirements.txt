@@ -1,0 +1,6 @@
+opencv-python
+numpy
+scikit-learn
+keras
+# A compatible TensorFlow backend is required by Keras.
+tensorflow
